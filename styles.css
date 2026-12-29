@@ -157,3 +157,6 @@ footer {
         display: flex;
     }
 }
+#contact a {
+  color: #c084fc;
+}
